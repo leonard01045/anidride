@@ -29,3 +29,5 @@ nome = nome + nome * nome / nome;    // si puo fare e con il valore cambia dato 
 Console.WriteLine(3+5);      
 
 Console.WriteLine( Convert.ToInt32(Console.ReadLine()) + 1);
+
+//modifica
